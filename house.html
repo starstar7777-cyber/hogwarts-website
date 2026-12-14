@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Hogwarts House</title>
+    <link rel="stylesheet" href="house.css">
+</head>
+<body>
+
+<header class="house-header">
+    <p>HOGWARTS SCHOOL OF WITCHCRAFT AND WIZARDRY</p>
+    <h1 id="house-name">WELCOME TO YOUR HOUSE</h1>
+    <div id="house-symbol" class="house-symbol"></div>
+    <h2 id="house-motto"></h2>
+    <p id="welcome-message"></p>
+</header>
+
+<nav>
+    <a href="#common-room">Common Room</a>
+    <a href="#history">History</a>
+    <a href="#traits">House Traits</a>
+    <a href="#members">Famous Members</a>
+    <a href="#facts">House Facts</a>
+</nav>
+
+<main>
+    <section id="common-room" class="content-section">
+        <h2>THE COMMON ROOM</h2>
+        <img id="house-image" src="" alt="House common room">
+        <p id="room-description"></p>
+    </section>
+
+    <section id="history" class="content-section">
+        <h2>HOUSE HISTORY</h2>
+        <p id="house-history"></p>
+    </section>
+
+    <section id="traits" class="content-section">
+        <h2>HOUSE TRAITS</h2>
+        <div id="house-traits" class="traits-container"></div>
+    </section>
+
+    <section id="members" class="content-section">
+        <h2>FAMOUS HOUSE MEMBERS</h2>
+        <div id="famous-members"></div>
+    </section>
+
+    <section id="facts" class="content-section">
+        <h2>INTERESTING HOUSE FACTS</h2>
+        <div id="house-facts"></div>
+    </section>
+
+    <div class="bottom-buttons">
+        <a href="index.html">BACK TO HOME</a>
+        <button onclick="window.location.href='quiz.html'">
+            TAKE THE SORTING QUIZ AGAIN
+        </button>
+    </div>
+</main>
+
+<footer>
+    HOGWARTS SCHOOL OF WITCHCRAFT AND WIZARDRY
+</footer>
+
+<script src="house.js"></script>
+</body>
+</html>

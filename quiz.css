@@ -1,0 +1,151 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:wght@400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #211914;
+    color: #f5e8cf;
+    font-family: 'EB Garamond', serif;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px 20px;
+}
+
+header h1 {
+    color: #d6ad68;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 4px;
+    font-size: 32px;
+}
+
+header p {
+    font-size: 18px;
+    margin: 6px;
+}
+
+.quiz-container {
+    width: 90%;
+    max-width: 800px;
+    margin: 25px auto 50px;
+    padding: 35px;
+    background: #38291f;
+    border: 2px solid #a98750;
+    border-radius: 8px;
+    box-shadow: 0 0 25px #00000080;
+}
+
+.hat {
+    text-align: center;
+    font-size: 65px;
+}
+
+.quiz-container > h2 {
+    text-align: center;
+    color: #d6ad68;
+    font-family: 'Cinzel', serif;
+}
+
+.instructions {
+    text-align: center;
+    font-size: 18px;
+}
+
+.progress-area {
+    margin: 30px 0;
+}
+
+#progress {
+    color: #e5c88e;
+    text-align: center;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #211914;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #d6ad68;
+    transition: width 0.3s;
+}
+
+.question-card {
+    background: #493629;
+    padding: 22px;
+    margin: 20px 0;
+    border: 1px solid #806440;
+    border-radius: 6px;
+}
+
+.question-card h3 {
+    color: #e5c88e;
+    font-size: 19px;
+    margin-top: 0;
+}
+
+.option {
+    display: block;
+    padding: 10px;
+    margin: 8px 0;
+    background: #38291f;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.option:hover {
+    background: #594331;
+}
+
+.option input {
+    accent-color: #d6ad68;
+    margin-right: 10px;
+}
+
+#submit-button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    background: #a98750;
+    color: #211914;
+    border: none;
+    border-radius: 5px;
+    font-family: 'Cinzel', serif;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#submit-button:hover {
+    background: #e0c28b;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #bba37e;
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 550px) {
+    .quiz-container {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}

@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogwarts Sorting Ceremony</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+<header>
+    <h1>THE SORTING CEREMONY</h1>
+    <p>Welcome to Hogwarts, young wizard.</p>
+    <p>The Sorting Hat is waiting to discover who you truly are.</p>
+</header>
+
+<main class="quiz-container">
+    <div class="hat">🎩</div>
+
+    <h2>Let the Sorting Begin!</h2>
+
+    <p class="instructions">
+        Answer all 20 questions honestly.
+        Choose only ONE answer for each question.
+    </p>
+
+    <div class="progress-area">
+        <p id="progress">Question 0 of 20 answered</p>
+        <div class="progress-bar">
+            <div id="progress-fill"></div>
+        </div>
+    </div>
+
+    <form id="sorting-quiz">
+        <div id="questions"></div>
+        <button type="submit" id="submit-button">
+            REVEAL MY HOUSE ✨
+        </button>
+    </form>
+</main>
+
+<footer>
+    HOGWARTS SCHOOL OF WITCHCRAFT AND WIZARDRY
+</footer>
+
+<script src="quiz.js"></script>
+</body>
+</html>

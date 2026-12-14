@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogwarts Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>HOGWARTS</h1>
+    <p>School of Witchcraft and Wizardry</p>
+    <p class="welcome">Your magical journey begins here...</p>
+</header>
+
+<main class="form-container">
+    <h2>Student Registration</h2>
+    <p class="subtitle">Welcome, young wizard!</p>
+
+    <form action="quiz.html">
+        <label for="name">FULL NAME</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">EMAIL ADDRESS</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="password">PASSWORD</label>
+        <input type="password" id="password" placeholder="Create a password" required>
+
+        <label>WHICH HOGWARTS HOUSE DO YOU LIKE?</label>
+
+        <div class="choices">
+            <label><input type="radio" name="favorite" value="Slytherin"> Slytherin</label>
+            <label><input type="radio" name="favorite" value="Gryffindor"> Gryffindor</label>
+            <label><input type="radio" name="favorite" value="Hufflepuff"> Hufflepuff</label>
+            <label><input type="radio" name="favorite" value="Ravenclaw"> Ravenclaw</label>
+        </div>
+
+        <label for="description">TELL US ABOUT YOURSELF</label>
+        <textarea id="description" placeholder="Write something about yourself..."></textarea>
+
+        <div class="button-group">
+            <button type="submit">NEXT →</button>
+            <button type="reset" class="reset-button">RESET</button>
+        </div>
+    </form>
+</main>
+
+<footer>
+    HOGWARTS SCHOOL OF WITCHCRAFT AND WIZARDRY
+</footer>
+
+</body>
+</html>
